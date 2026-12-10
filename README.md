@@ -10,9 +10,11 @@ I'm a senior full-stack engineer in Algiers. I've worked with JavaScript, React 
 
 I've also led a small team on a React, TypeScript and PostgreSQL product, and taught web development at a school in Algiers.
 
-**A project to look at**
+**Projects to look at**
 
 [LedgerFlow](https://github.com/Fouza/ledgerflow) is a workspace that puts a company's calls, notes and tasks on one timeline. It's written in TypeScript and shows how I handle background jobs and live updates. The [live demo](https://ledgerflow-ivory.vercel.app) signs you in with one click. The README says which parts are real and which use sample data.
+
+ELTC School back office ([web app](https://github.com/Fouza/eltc-backoffice-web), [API](https://github.com/Fouza/eltc-backoffice-api)) is the app a multi-campus language school uses for registrations, attendance, payments and certificates. It's written in React, Node.js and MongoDB.
 
 **Writing**
 
